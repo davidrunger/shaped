@@ -9,7 +9,6 @@ gemspec
 
 group :development, :test do
   gem 'amazing_print'
-  gem 'pry-byebug', github: 'davidrunger/pry-byebug'
   gem 'rake'
   gem 'rubocop', require: false
   gem 'rubocop-performance', require: false
